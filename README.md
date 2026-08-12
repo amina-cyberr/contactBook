@@ -63,7 +63,7 @@ Action buttons (Edit/Delete)
 Clone the repository:
 
 bash
-git clone https://github.com/yourusername/contact-book.git
+git clone https://github.com/amina-cyberr/contactBook.git
 Open index.html in your browser
 
 No additional setup required - it's a static web application!
