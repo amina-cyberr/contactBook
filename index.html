@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Contact Book</h1>
+    <div class="ContactForm">
+        <h2>Add New Contact</h2> 
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="tel" id="phone" placeholder="Phone">
+        <select id="category" required>
+            <option value="">Select Category</option>
+            <option value="Family">Family</option>
+            <option value="Friends">Friends</option>
+            <option value="Business">Business</option>
+            <option value="Work">Work</option>
+        </select>           
+        <button type="submit">Add Contact</button>
+    </form>
+    </div>
+   <div class="ContactList">
+    <h2>Contact List</h2>
+    <table id="contactTable" class="ContactTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Category</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Contacts will be dynamically added here -->
+        </tbody>    
+   </div>
+    </div>  
+
+<script type="module" src="dist/index.js"></script>
+</body>
+</html>
